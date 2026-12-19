@@ -337,6 +337,9 @@ module rv_tracer #(
         // init
         branch_valid = '0;
         branch_taken = '0;
+        address = '0;
+        updiscon = '0;
+        turn_on_tracer_d = turn_on_tracer_q;
         
         privchange_d = privchange_q;
         // context_change_d = context_change_q;

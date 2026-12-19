@@ -229,6 +229,10 @@ module te_packet_emitter
         used_bits = '0;
         packet_type_o = te_pkg::F0SF0;
         update_latest_addr = '0;
+        notify = '0;
+        updiscon = '0;
+        irreport = '0;
+        irdepth = '0;
         
         if(valid_i) begin
         /*  branch_map_flush_o
